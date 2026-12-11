@@ -1,0 +1,5 @@
+Projeto de Gerenciamento de Configuração
+
+Este projeto utiliza Git e GitHub para demonstrar o controle de versões e o gerenciamento de artefatos de software.
+
+As alterações realizadas fazem parte da atividade prática da disciplina Projeto de Software.
